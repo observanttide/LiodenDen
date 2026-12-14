@@ -1,4 +1,5 @@
-@import url('font-family: 'Arvo', serif;');
+@import url('https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Yuyu&display=swap');
+font-family: "Yuyu", sans-serif;
 
 /* # 9bd8f8 - light gray - rgb(147,155,147,1)
 # 166858 - light blue - rgb(82,102,108,1) 
@@ -26,7 +27,7 @@ body {
 	position: relative;
 	background-repeat: no-repeat;
 	background-size: cover !important;
-	font-family: 'Arvo';
+	font-family: 'Yuyu';
 	color: #9bd8f8
 }
 
@@ -178,14 +179,14 @@ button.button:hover{
 .alert-warning {
 	background: rgb(16, 83, 110,.7) !important;
 	border: none;
-	color: #8ea36f;
+	color: #d0e0a8;
 	border-radius: 0px !important
 }
 
 .alert-danger {
 	background: rgb(17, 145, 138,.7) !important;
 	border: none;
-	color: #99b079;
+	color: #9ae3c3;
 	border-radius: 0px !important
 }
 
@@ -195,7 +196,7 @@ h1 {
 	color: #39b98a;
 	font-size: 30px;
 	text-align: center;
-        font-family: 'Arvo';
+        font-family: 'Yuyu';
 }
 
 
@@ -283,7 +284,7 @@ text-shadow: none !important
 .sidebar h3 {
 	color: #39b98af !important;
         font-size: 16px !important;
-        font-family: 'Arvo';
+        font-family: 'Yuyu';
 }
 
 /* RIGHT SIDE PANELS */
@@ -469,7 +470,7 @@ td.right {
 
 /* PREGGO LIONS */
 .cave-grid>img {
-content: url('https://i.ibb.co/cvsqMg4/microburstflood-caves.png')!important;
+content: url('https://i.ibb.co/tMtpsVFR/Untitled1316-20261208161759.png')!important;
 }
 
 
@@ -477,12 +478,12 @@ content: url('https://i.ibb.co/cvsqMg4/microburstflood-caves.png')!important;
 
 /* UNCREATED MOUND */
 .mound-grid img {
-	content: url('https://static.lioden.com/images/items/Food/critterotter.png');
+	content: url('https://static.lioden.com/images/beetles/coprisdracunculus/male/left/jade.png');
 	margin-bottom: 5px;
 }
 
-a[href="unsorted-beetles.php?id=28280"]>.mound-grid>img {
-	content: url('https://i.ibb.co/BTg1VwR/ottercarcass.png')!important;
+a[href="unsorted-beetles.php?id=378623"]>.mound-grid>img {
+	content: url('https://static.lioden.com/images/beetles/stolasimperialis/male/left/implexa.png')!important;
 }
 
 /* FEED ALL, PLAY ALL */
