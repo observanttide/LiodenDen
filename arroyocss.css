@@ -764,7 +764,7 @@ margin-bottom: 35px;
 }
 
 .breadcrumb:after { 
-content:'CSS by grassman (#243884) ★';
+content:'Welcome to the Arroyo Pride';
 right: 110px;
 position: absolute;
 color: #396c44;
@@ -984,7 +984,7 @@ img[src$="den_showcase.png"] {
 }
 
 img[src$="den_beetlebook.png"] {
-	content: url('https://static.lioden.com/images/items/Beetles/beetleproagoderusrangifergreen.png');
+	content: url('https://static.lioden.com/images/items/Decoration/peachfacedlovebird.png');
 	width: 100% !important; 
 	max-width: 80px !important;
 }
