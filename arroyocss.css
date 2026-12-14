@@ -27,7 +27,7 @@ body {
 	position: relative;
 	background-repeat: no-repeat;
 	background-size: cover !important;
-	font-family: 'Yuyu';
+	font-family: 'Tenor Sans';
 	color: #9bd8f8
 }
 
@@ -194,9 +194,9 @@ button.button:hover{
 
 h1 {
 	color: #39b98a;
-	font-size: 30px;
+	font-size: 40px;
 	text-align: center;
-        font-family: 'Yuyu';
+        font-family: 'Tenor Sans';
 }
 
 
@@ -284,7 +284,7 @@ text-shadow: none !important
 .sidebar h3 {
 	color: #39b98af !important;
         font-size: 16px !important;
-        font-family: 'Yuyu';
+        font-family: 'Tenor Sans';
 }
 
 /* RIGHT SIDE PANELS */
@@ -538,7 +538,7 @@ textarea:focus {
 	background: #2d563d !important;
 	color: #9bd8f8 !important;
 	border: none !important;
-	font-family: 'Arvo' !important;
+	font-family: 'Tenor Sans' !important;
 	text-align: center !important;}
 
 /* PASSWORD */
@@ -604,7 +604,7 @@ select {
 	background: #396c44 !important;
 	color: #9bd8f8 !important;
 	border: none !important;
-	font-family: 'Arvo';
+	font-family: 'Tenor Sans';
 	text-align: center !important;}
   
 select:focus {
@@ -765,7 +765,7 @@ margin-bottom: 35px;
 }
 
 .breadcrumb:after { 
-content:'Welcome to the Arroyo Pride';
+content:'Welcome to the Arroyo Pride!';
 right: 110px;
 position: absolute;
 color: #396c44;
